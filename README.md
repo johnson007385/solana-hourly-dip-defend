@@ -1,5 +1,9 @@
 # Dip-and-Defend — Solana Hourly Bars
 
+[![make.fun · u-tidy-panda-57-1115-free-solana-e325f39e](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-free-solana-e325f39e)
+[![rank](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/johnson007385/solana-hourly-dip-defend/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-free-solana-e325f39e)
+[![reward](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/johnson007385/solana-hourly-dip-defend/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-free-solana-e325f39e)
+
 Entry for the make.fun competition
 [Free Solana Hourly Bars Sprint: 72h Net PnL (Top 10 Paid)](https://make.fun/c/u-tidy-panda-57-1115-free-solana-e325f39e)
 (`bars-replay/v1`, hourly bars, 7 Solana symbols, net PnL ranking, prize requires
